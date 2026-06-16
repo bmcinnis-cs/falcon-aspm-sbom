@@ -1,0 +1,6 @@
+.env
+app_sboms.json
+cyclonedx/
+.venv/
+__pycache__/
+*.pyc
